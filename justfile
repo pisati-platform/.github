@@ -44,6 +44,7 @@ ci-checkout:
 # Every lint gate
 lint:
     {{ just_executable() }} ci-fresh actions-check workflow-audit actionlint shell-lint reuse-lint
+    echo changed >> README.md
 
 # Every gate. Run before committing
 ci: lint
