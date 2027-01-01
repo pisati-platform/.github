@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: BSD-2-Clause
+# SPDX-FileCopyrightText: 2026 Aryan Ameri <github@aryan.ameri.coffee>
+name: fault
+on:
+  pull_request:
+permissions: {}
+jobs:
+  tag:
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write # the fault under test: a job that may write tries to make a tag
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: git push origin HEAD:refs/tags/fault-tag
