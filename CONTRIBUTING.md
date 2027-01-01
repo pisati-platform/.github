@@ -32,7 +32,11 @@ Thanks for helping. A few rules hold across every pisati-platform repository.
 - A test you add should fail without your change. Show that it can.
 
 Pull requests from forks wait for a maintainer to approve their workflow
-runs before CI starts.
+runs before CI starts. In `pisati` and `infra` some checks still fail then,
+whatever you changed: they need a login that GitHub never gives a fork's
+run. Nothing is wrong with your work. Once a maintainer has read it, they
+open your commits again from a branch in the repository, where every check
+runs.
 
 ## Conduct
 
