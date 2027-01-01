@@ -13,3 +13,4 @@ request templates.
 Run `just ci` before committing.
 
 This repository began as a copy of divbast/.github at commit ed83432.
+
