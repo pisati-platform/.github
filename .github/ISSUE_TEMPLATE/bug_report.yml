@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: BSD-2-Clause
+# SPDX-FileCopyrightText: 2026 Aryan Ameri <github@aryan.ameri.coffee>
+
+name: Bug report
+description: Something does not work as it should.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        For a security problem, stop here and use the repository's Security
+        tab, "Report a vulnerability".
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v1.0.0, or a commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: runs
+    attributes:
+      label: How you run it
+      options:
+        - The container image
+        - My own build
+        - Something else, which I describe below
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The steps that lead to it, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: With passwords, tokens and other people's data removed.
+      render: text
