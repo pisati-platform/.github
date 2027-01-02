@@ -9,10 +9,30 @@ Thanks for helping. A few rules hold across every pisati-platform repository.
 
 ## Commits
 
-- Linux-kernel style: a `subsystem: short description` subject under 75
-  characters, in the imperative mood ("fix", not "fixed"), a blank line,
-  then a body wrapped at about 75 columns saying *why* the change is
-  needed, not only what it does.
+- Write the first line as `type(area): subject`, for example
+  `fix(feed): keep the order of posts`. This form is called
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+  The area is optional. Write the subject as an order: "fix", not "fixed".
+- Use one of these types:
+  - `feat`: something new for the people who use the project
+  - `fix`: a fault repaired
+  - `perf`: the same result, faster or with less memory
+  - `revert`: an earlier change taken back
+  - `docs`: documentation only
+  - `test`: tests only
+  - `refactor`: code rewritten, with the same behaviour
+  - `build`: how the project is built
+  - `ci`: the workflows that check it
+  - `chore`: everything else
+- If people must change something on their side after your change, put a `!`
+  before the colon, as in `feat(config)!: …`. Say what they must do in a line
+  `BREAKING CHANGE: …` at the end of the body, above any trailers.
+- After the first line, leave a blank line. Then say *why* the change is
+  needed, not only what it does, in lines of about 75 characters.
+- Give your pull request a title in the same form, at most 65 characters
+  long. All its commits become one commit on main, and the title becomes its
+  first line. A check reads the title, and the next version number and the
+  release notes are made from it.
 - Sign every commit (`git commit -S`). The main branch accepts only
   verified signatures.
 - Work done with an LLM's help ends its body with two trailers, and
